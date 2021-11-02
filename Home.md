@@ -31,6 +31,7 @@ This is ideal if you wish to use any pages with Google for tracking user engagem
 ### Installation:
 
 Install the plugin into your local Moodle under /Local/pages/
-Adding and managing pages:
+
+### Adding and managing pages:
 
 In Moodle under Site Administration -> plugins -> local plugins->pages will be the links to add new pages and edit the plugin settings.
